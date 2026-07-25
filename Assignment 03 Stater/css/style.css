@@ -1,0 +1,420 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 3000px;
+  width: 100%;
+  font-family: 'Segoe UI';
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+h2 {
+  font-weight: 400;
+  font-size: 30px;
+}
+
+/* BANNER */
+
+.banner {
+  width: 100%;
+  height: 70vh;
+  background: 
+    linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+    url("../images/banner.jpg") no-repeat;
+  color: white;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.banner-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  top: 30%;
+}
+
+.banner-content h1{
+  font-size: 50px;
+  font-weight: 200;
+}
+
+/* NAVBAR */
+
+.navbar {
+  position: relative;
+  height: 80px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar a {
+  height: 100%;
+  width: 180px;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-right: 1px solid #d6d6d6;
+}
+
+.navbar a:first-child {
+  border-left: 1px solid #d6d6d6;
+}
+
+.avatar + a{
+    border-left:1px solid #d6d6d6;
+}
+
+.navbar a span {
+  color: black;
+}
+
+.navbar .ic {
+  color: #199cdb;
+}
+
+.avatar {
+  position: relative;
+  width: 220px;
+  height: 80px;
+  flex-shrink: 0;
+}
+
+.avatar img {
+  position: absolute;
+  width: 150px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 8px solid white;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  box-shadow: 0 0 0 1px #eeeeee;
+} 
+
+/* PERSONAL INFO */
+
+.target-info {
+  width: 100%;
+  height: 410px;
+  display: flex;
+  flex: 2;
+  background-color: burlywood;
+}
+
+#target, #info {
+  flex: 1;
+  padding: 70px 50px;
+}
+
+#target {
+  background-color: rgb(241, 241, 241);
+}
+
+#target .section-content {
+  margin-top: 30px;
+  color: rgb(94, 94, 94);
+}
+
+#info {
+  background-color: rgb(230, 230, 230);
+}
+
+.info-list {
+  list-style: none;
+  margin-top: 30px;
+}
+
+.info-list span {
+  color: rgb(94, 94, 94);
+}
+
+.info-contact {
+  margin-top: 20px;
+}
+
+.info-contact a {
+  color: rgb(0, 153, 255);
+  font-size: 20px;
+}
+
+/* CAREER INFO */
+
+.career-info {
+  width: 100%;
+  height: 1100px;
+  margin: 40px 0;
+  padding: 0 200px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 5fr 3fr;
+  gap: 30px;
+}
+
+.career-info .icon {
+  font-size: 40px;
+}
+
+.career-info .section{
+  border: 1px solid rgb(225, 225, 225);
+  padding: 0px 30px;
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  grid-template-rows: 20% 1fr;
+}
+
+.career-info .section-title{
+  align-self: center;
+  justify-self: self-start;
+}
+.career-info .icon {
+  align-self: center;
+  justify-self: center;
+}
+
+.career-info li {
+  margin-left: 20px;
+  padding-left: 5px;
+  text-align: justify;
+}
+
+.career-info li::marker {
+  color: #199cdb;
+  font-size: 1.4em;
+}
+
+.career-info .section-content {
+  grid-column: 1/3;
+}
+
+#hobby,
+#language,
+#skill {
+  grid-template-rows: 100px 1fr;
+}
+
+.career-info .content-1 span {
+  padding: 0 10px;
+  border: 1px solid #199cdb;
+  background-color: #199cdb;
+  border-radius: 7px;
+  color: white;
+}
+
+.career-info .content-2{
+  margin-top: 30px;
+}
+
+#hobby .section-content {
+  margin-left: -25px;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 1fr 4fr;
+  align-content: flex-start;
+  justify-items: center;
+}
+
+#hobby .ic {
+  width: 50px;
+  height: 50px;
+  font-size: 22px;
+  color: #199cdb;
+  border: #199cdb 1px solid;
+  border-radius: 50%;
+  text-align: center;
+  align-content: center;
+}
+
+#hobby .hb {
+  white-space: nowrap;
+}
+
+#language .section-content{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#skill .section-content{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.level {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.level span {
+    width: 50px;
+    height: 3px;
+    background-color: #d6d6d6;
+    display: inline-block;
+}
+
+.level span.active {
+    background-color: #199cdb;
+}
+
+/* CERTIFICATE*/
+
+#certificate {
+  height: 480px;
+  width: 100%;
+  padding: 50px 200px;
+  background-color:rgb(241, 241, 241);
+}
+
+#certificate .section-content{
+  margin-top: 40px;
+  display: grid;
+  gap: 40px;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+#certificate img {
+  height: 100px;
+}
+
+ .ct{
+  height: 100px;
+  display: flex;
+  gap: 20px;
+}
+
+#certificate p {
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+#certificate .content-2::before {
+  content: "";
+  width: 1px;
+  height: 100px;
+  margin-left: -10px;
+  background-color: #d6c08d;
+}
+
+#certificate .content-3 {
+  margin-top: 20px;
+  position: relative;
+}
+
+#certificate .content-3::before {
+  content: "";
+  width: 1110px;
+  height: 1px;
+  background-color: #d6c08d;
+  position: absolute;
+  top: -40px;
+}
+
+/* PROJECT */
+
+#project {
+  height: 720px;
+  width: 100%;
+  padding: 40px 200px;
+}
+
+#project .section-title {
+  margin-bottom: 30px;
+}
+
+#project .section-content {
+  height: 550px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+#project .content{
+  width: 350px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #d6d6d6;
+}
+
+.pj-img{
+  height: 200px;
+}
+
+#project li {
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+}
+
+.project-title {
+  padding: 10px 0 10px 20px;
+  border-top: 1px solid #d6d6d6;
+  font-weight: 500;
+}
+
+.job-position {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  padding: 10px 0 10px 20px;
+  border-top: 1px solid #d6d6d6;
+}
+
+.project-year {
+  padding: 0 10px;
+  border: 1px solid #199cdb;
+  background-color: #199cdb;
+  border-radius: 15px;
+  color: white;
+}
+
+.job-description td {
+  padding: 8px;
+  border-top: 1px solid #d6d6d6;
+  vertical-align: top;
+}
+
+.job-description td:first-child {
+  width: 90px;
+}
+
+/* CONTACT */
+
+#contact {
+  height: 100px;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  justify-content: center;
+  background-color: rgb(241, 241, 241);
+}
+
+#contact a {
+  text-decoration: none;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+#contact .ic {
+  font-size: 26px;
+  color: #199cdb;
+  margin-right: 5px;
+}
