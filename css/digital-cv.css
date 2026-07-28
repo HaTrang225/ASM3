@@ -1,0 +1,153 @@
+* { 
+  box-sizing: border-box; 
+}
+
+body { 
+  margin: 0; 
+  padding: 28px; 
+  background: #fff; 
+  font-family: "Segoe UI", Arial, sans-serif; 
+  color: #222; 
+}
+
+.charter-grid { 
+  max-width: 1200px; 
+  margin: auto; 
+  padding: 14px; 
+  background: blue; 
+  display: grid; 
+  grid-template-columns: 2fr 1fr 1fr; 
+  grid-template-areas: "goals team timeline" "scopes primary timeline"; 
+  gap: 14px; 
+  box-shadow: 0 3px 12px rgba(0,0,0,.35); 
+}
+
+.charter-box { 
+  background: #edf7ff;
+  padding: 14px; 
+}
+
+.charter-box h2 { 
+  color: blue; 
+  font-size: 24px; 
+  border-bottom: 1px solid #b8c8d0; 
+  padding-bottom: 9px; 
+  margin-bottom: 8px; 
+}
+
+.goals { 
+  grid-area: goals; 
+}
+
+.scopes { 
+  grid-area: scopes; 
+}
+
+.team { 
+  grid-area: team; 
+}
+
+.primary { 
+  grid-area: primary; 
+}
+
+.timeline { 
+  grid-area: timeline; 
+}
+
+.charter-row { 
+  display: grid; 
+  grid-template-columns: 70px 1fr; 
+  gap: 12px; 
+  align-items: start; 
+  padding: 12px 8px; 
+  border-bottom: 1px solid #d7e2e8; 
+}
+
+.charter-row i { 
+  font-size: 24px; 
+  text-align: center; 
+}
+
+.charter-row p, .timeline-row p { 
+  margin: 4px 0 0; 
+}
+
+.scope-grid { 
+  display: grid; 
+  grid-template-columns: 1fr 1fr; 
+  gap: 45px; 
+  padding: 0 10px; 
+}
+
+.scope-grid h3 { 
+  font-size: 20px; 
+}
+
+.timeline-row { 
+  display: grid; 
+  grid-template-columns: 58px 1fr; 
+  gap: 10px; 
+  padding: 10px 0; 
+  align-items: center; 
+}
+
+.timeline-row > span { 
+  width: 42px; 
+  height: 42px; 
+  display: grid; 
+  place-items: center; 
+  background: #9c80f4; 
+  color: #fff; 
+  border: 2px solid #777; 
+  border-radius: 50%; 
+  font-size: 18px; 
+}
+
+.timeline-row > div { 
+  border-bottom: 1px dashed #55c7d7; 
+  padding-bottom: 8px; 
+}
+
+@media (max-width: 991.98px) {
+  body { 
+    padding: 12px; 
+  }
+
+  .charter-grid { 
+    grid-template-columns: 1fr; 
+    grid-template-areas: "goals" "scopes" "team" "primary" "timeline"; 
+  }
+
+  .charter-row { 
+    grid-template-columns: 1fr; 
+    text-align: left; 
+  }
+
+  .charter-row i { 
+    text-align: center; 
+  }
+
+  .scope-grid { 
+    grid-template-columns: 1fr; gap: 8px; 
+  }
+}
+
+@media (max-width: 575.98px) {
+  body { 
+    padding: 6px; 
+  }
+
+  .charter-grid { 
+    padding: 10px; 
+    gap: 10px; 
+  }
+
+  .charter-box { 
+    padding: 12px; 
+  }
+
+  .timeline-row { 
+    grid-template-columns: 1fr; 
+  }
+}
